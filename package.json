@@ -1,0 +1,19 @@
+{
+  "name": "bootcamp-manz",
+  "version": "1.0.0",
+  "description": "Mi primer proyecto Javascript",
+  "main": "index.js",
+  "scripts": {
+    "dev": "servor src/ index.html 1234 --reload"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.30.3",
+  "type": "module",
+  "devDependencies": {
+    "oxfmt": "^0.35.0",
+    "oxlint": "^1.50.0",
+    "servor": "^4.0.2"
+  }
+}
